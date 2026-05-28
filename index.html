@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cargo Manifest Validator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Cargo Manifest Validator 🚢</h1>
+
+    <div class="card">
+
+      <input id="containerId" placeholder="Container ID" />
+      <input id="destination" placeholder="Destination" />
+      <input id="weight" placeholder="Weight" />
+      <input id="unit" placeholder="Unit (kg or lb)" />
+      <select id="hazmat">
+        <option value="false">Hazmat: No</option>
+        <option value="true">Hazmat: Yes</option>
+      </select>
+
+      <button onclick="checkManifest()">Validate</button>
+
+      <div id="output"></div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
